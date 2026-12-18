@@ -1,0 +1,8 @@
+{
+  "appId": "com.floatymusic.app",
+  "productName": "FloatyMusic",
+  "directories": { "output": "dist", "buildResources": "assets" },
+  "files": ["out/**/*", "package.json"],
+  "win": { "target": [{ "target": "nsis", "arch": ["x64"] }] },
+  "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "perMachine": false }
+}
