@@ -1,7 +1,7 @@
-import { resolve } from 'path'
-import { defineConfig, externalizeDepsPlugin } from 'electron-vite'
-import react from '@vitejs/plugin-react'
-import tailwindcss from 'tailwindcss'
+import { resolve } from "path";
+import { defineConfig, externalizeDepsPlugin } from "electron-vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "tailwindcss";
 
 export default defineConfig({
   main: { plugins: [externalizeDepsPlugin()] },
@@ -9,11 +9,11 @@ export default defineConfig({
   renderer: {
     resolve: {
       alias: {
-        '@renderer': resolve('src/renderer/src'),
-        '@shared': resolve('src/shared')
-      }
+        "@renderer": resolve("src/renderer/src"),
+        "@shared": resolve("src/shared"),
+      },
     },
-    css: { postcss: { plugins: [tailwindcss(resolve('tailwind.config.js'))] } },
-    plugins: [react()]
-  }
-})
+    css: { postcss: { plugins: [tailwindcss(resolve("tailwind.config.js"))] } },
+    plugins: [react()],
+  },
+});
