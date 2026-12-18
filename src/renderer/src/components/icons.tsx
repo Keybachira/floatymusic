@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import type { ReactNode } from "react";
 
 export function SpotifyLogo({ size = 24 }: { size?: number }) {
   return (
@@ -10,29 +10,39 @@ export function SpotifyLogo({ size = 24 }: { size?: number }) {
         <path d="M7.2 15.5Q12 14.2 16.8 16.4" strokeWidth="1.4" />
       </g>
     </svg>
-  )
+  );
 }
 
 export function Equalizer({ active }: { active: boolean }) {
   return (
-    <span className={`eq inline-flex items-end h-3 ${active ? '' : 'paused'}`} aria-hidden>
+    <span
+      className={`eq inline-flex items-end h-3 ${active ? "" : "paused"}`}
+      aria-hidden
+    >
       <span style={{ height: 12 }} />
       <span style={{ height: 12 }} />
       <span style={{ height: 12 }} />
     </span>
-  )
+  );
 }
 
 interface IconBtnProps {
-  children: ReactNode
-  onClick?: () => void
-  title: string
-  active?: boolean
-  disabled?: boolean
-  className?: string
+  children: ReactNode;
+  onClick?: () => void;
+  title: string;
+  active?: boolean;
+  disabled?: boolean;
+  className?: string;
 }
 
-export function IconBtn({ children, onClick, title, active, disabled, className = '' }: IconBtnProps) {
+export function IconBtn({
+  children,
+  onClick,
+  title,
+  active,
+  disabled,
+  className = "",
+}: IconBtnProps) {
   return (
     <button
       type="button"
@@ -41,9 +51,9 @@ export function IconBtn({ children, onClick, title, active, disabled, className 
       aria-pressed={active}
       disabled={disabled}
       onClick={onClick}
-      className={`icon-btn no-drag ${active ? 'on' : ''} ${className}`}
+      className={`icon-btn no-drag ${active ? "on" : ""} ${className}`}
     >
       {children}
     </button>
-  )
+  );
 }
